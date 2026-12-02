@@ -1,4 +1,3 @@
-
 # Intelligent Document Question Answering System using RAG & LLMs
 
 An AI-powered **Intelligent Document Question Answering System** developed using Retrieval Augmented Generation (RAG), Large Language Models (LLMs), Semantic Search, and Vector Databases.
