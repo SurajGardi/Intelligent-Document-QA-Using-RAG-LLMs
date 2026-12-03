@@ -33,7 +33,7 @@ from sentence_transformers import SentenceTransformer
 
 def extract_text_from_pdf(pdf_file):
     # Store extracted text from all readable PDF pages.
-    text = ""
+    text = " "
 
     try:
         pdf_reader = PyPDF2.PdfReader(pdf_file)
