@@ -1,5 +1,6 @@
 # Intelligent Document Question Answering System using RAG & LLMs
 
+
 An AI-powered **Intelligent Document Question Answering System** developed using Retrieval Augmented Generation (RAG), Large Language Models (LLMs), Semantic Search, and Vector Databases.
 
 The application enables users to upload PDF documents, ask questions in natural language, retrieve relevant information using semantic similarity search, and generate context-aware answers using Llama 3.2 1B through Ollama.
