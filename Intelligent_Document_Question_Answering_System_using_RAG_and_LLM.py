@@ -22,7 +22,6 @@ import requests
 
 from sentence_transformers import SentenceTransformer
 
-
 # =========================================================
 # Function Name : extract_text_from_pdf
 # Author        : Suraj Vikas Gardi
